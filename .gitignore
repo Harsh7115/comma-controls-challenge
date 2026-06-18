@@ -1,5 +1,5 @@
+env/
 __pycache__/
+*.pyc
 data/
 report.html
-models/tinyphysics_*.onnx
-*.swp
